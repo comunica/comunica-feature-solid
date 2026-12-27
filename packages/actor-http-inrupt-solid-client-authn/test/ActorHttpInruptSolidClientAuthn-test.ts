@@ -86,6 +86,7 @@ describe('ActorHttpInruptSolidClientAuthn', () => {
     it('should run with a logger', async() => {
       const logger = new LoggerVoid();
       const spy = jest.spyOn(logger, 'info');
+      jest.spyOn(logger, 'isLevelEnabled').mockReturnValue(true);
 
       await actor.run({
         input: <Request> { url: 'https://www.google.com/' },
@@ -114,6 +115,7 @@ describe('ActorHttpInruptSolidClientAuthn', () => {
     it('should run with a logger without init', async() => {
       const logger = new LoggerVoid();
       const spy = jest.spyOn(logger, 'info');
+      jest.spyOn(logger, 'isLevelEnabled').mockReturnValue(true);
 
       await actor.run({
         input: <Request> { url: 'https://www.google.com/' },
