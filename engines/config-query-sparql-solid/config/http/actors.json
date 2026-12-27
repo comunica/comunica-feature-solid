@@ -5,7 +5,7 @@
   ],
   "import": [
     "ccqss:config/http/actors-inrupt-solid-client-authn.json",
-    "ccqs:config/http/actors-limit-rate.json",
+    "ccqs:config/http/actors-limit-rate-v5-4-1.json",
     "ccqs:config/http/actors-wayback.json"
   ]
 }
