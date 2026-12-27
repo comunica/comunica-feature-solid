@@ -65,6 +65,6 @@
     "typedoc": "^0.28.0",
     "typescript": "^5.9.3",
     "webpack": "^5.64.4",
-    "webpack-cli": "^7.0.0"
+    "webpack-cli": "^8.0.0"
   }
 }
